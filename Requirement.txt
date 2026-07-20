@@ -1,0 +1,6 @@
+# Packages
+
+pandas
+numpy
+sqlalchemy 
+pyodbc
